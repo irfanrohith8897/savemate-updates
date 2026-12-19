@@ -1,14 +1,18 @@
 {
   "android": {
-    "versionCode": 8,
-    "versionName": "2.3.1",
-    "url": "https://drive.usercontent.google.com/download?id=1231-DGCEHlBRCq1MDjqkaYVrXm4HWIUX&export=download&confirm=t",
-    "notes": "Separate Pictures, Thumbnail, Comments, and Browser workspace pages; video thumbnails, playlist selection, subtitles, and custom color controls."
+    "versionCode": 9,
+    "versionName": "2.3.2",
+    "url": "https://github.com/irfanrohith8897/savemate-updates/releases/download/v2.3.2/SaveMate-2.3.2-universal.apk",
+    "urls": {
+      "arm64-v8a": "https://github.com/irfanrohith8897/savemate-updates/releases/download/v2.3.2/SaveMate-2.3.2-arm64.apk",
+      "arm64": "https://github.com/irfanrohith8897/savemate-updates/releases/download/v2.3.2/SaveMate-2.3.2-arm64.apk"
+    },
+    "notes": "Per-video subtitles toggle when captions are available; incognito workspace, browser toolbar improvements, and removal of device counts."
   },
   "windows": {
-    "versionCode": 6,
-    "versionName": "2.2.1",
-    "url": "https://github.com/irfanrohith8897/savemate-updates/releases/download/v2.3.1/SaveMate-2.2.1-Windows-Setup.exe",
-    "notes": "Separate workspace tools, custom color controls, video thumbnails, and in-app update checks."
+    "versionCode": 7,
+    "versionName": "2.2.2",
+    "url": "https://github.com/irfanrohith8897/savemate-updates/releases/download/v2.3.2/SaveMate-2.2.2-Windows-Update.exe",
+    "notes": "Per-video subtitles toggle, Workspace incognito, pause and resume, browser toolbar, and small automatic app updater."
   }
 }
