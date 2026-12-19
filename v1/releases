@@ -1,0 +1,14 @@
+{
+  "android": {
+    "versionCode": 8,
+    "versionName": "2.3.1",
+    "url": "https://github.com/irfanrohith8897/savemate-updates/releases/download/v2.3.1/SaveMate-2.3.1-universal.apk",
+    "notes": "Separate Workspace tool pages, custom color wheel, analysis thumbnail, playlists, subtitles, and update checker."
+  },
+  "windows": {
+    "versionCode": 6,
+    "versionName": "2.2.1",
+    "url": "https://github.com/irfanrohith8897/savemate-updates/releases/download/v2.3.1/SaveMate-2.2.1-Windows-Setup.exe",
+    "notes": "Separate Workspace tool pages, custom color wheel, analysis thumbnail, and in-app update checker."
+  }
+}
