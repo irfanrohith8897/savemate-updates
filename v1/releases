@@ -1,18 +1,14 @@
 {
   "android": {
-    "versionCode": 10,
-    "versionName": "2.4.0",
-    "url": "https://github.com/irfanrohith8897/savemate-updates/releases/download/v2.4.0/SaveMate-2.4.0-universal.apk",
-    "urls": {
-      "arm64-v8a": "https://github.com/irfanrohith8897/savemate-updates/releases/download/v2.4.0/SaveMate-2.4.0-arm64.apk",
-      "arm64": "https://github.com/irfanrohith8897/savemate-updates/releases/download/v2.4.0/SaveMate-2.4.0-arm64.apk"
-    },
-    "notes": "Per-video subtitles toggle, incognito mode, playlist and media downloads, concurrent download queue controls, multi-tab browser, and styled settings."
+    "versionCode": 18,
+    "versionName": "2.6.0 Primary",
+    "url": "https://github.com/irfanrohith8897/savemate-updates/releases/download/v2.6.0/SaveMate-2.6.0-Primary-universal.apk",
+    "notes": "Primary release. Faster repeat analysis, shorter network retries, and parallel downloads for segmented media."
   },
   "windows": {
-    "versionCode": 8,
-    "versionName": "2.4.0",
-    "url": "https://github.com/irfanrohith8897/savemate-updates/releases/download/v2.4.0/SaveMate-2.4.0-Windows-Update.exe",
-    "notes": "Per-video subtitles toggle, incognito mode, playlist and media downloads, concurrent download queue controls, multi-tab browser, and styled settings."
+    "versionCode": 17,
+    "versionName": "2.6.0 Primary",
+    "url": "https://github.com/irfanrohith8897/savemate-updates/releases/download/v2.6.0/SaveMate-2.6.0-Primary-Windows-Setup.exe",
+    "notes": "Primary release. Faster repeat analysis, shorter network retries, and parallel downloads for segmented media."
   }
 }
