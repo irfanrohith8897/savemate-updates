@@ -1,14 +1,14 @@
 {
   "android": {
-    "versionCode": 19,
-    "versionName": "2.7.0",
-    "url": "https://github.com/irfanrohith8897/savemate-updates/releases/download/v2.7.0/SaveMate-2.7.0-universal.apk",
-    "notes": "Download recovery and retries, scheduling, quality presets, previews, batch links, conversion, storage tools, subtitle languages and smoother controls."
+    "versionCode": 22,
+    "versionName": "2.7.3",
+    "url": "https://github.com/irfanrohith8897/savemate-updates/releases/download/v2.7.3/SaveMate-2.7.3-universal.apk",
+    "notes": "Improved subtitle fetching and embedding, including in Incognito mode."
   },
   "windows": {
-    "versionCode": 18,
-    "versionName": "2.7.0",
-    "url": "https://github.com/irfanrohith8897/savemate-updates/releases/download/v2.7.0/SaveMate-2.7.0-Windows-Setup.exe",
-    "notes": "Download recovery and retries, scheduling, quality presets, previews, batch links, conversion, storage tools, subtitle languages and smoother controls."
+    "versionCode": 21,
+    "versionName": "2.7.3",
+    "url": "https://github.com/irfanrohith8897/savemate-updates/releases/download/v2.7.3/SaveMate-2.7.3-Windows-Setup.exe",
+    "notes": "Improved subtitle fetching and embedding, including in Incognito mode."
   }
 }
