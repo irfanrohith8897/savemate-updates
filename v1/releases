@@ -1,14 +1,14 @@
 {
   "android": {
-    "versionCode": 18,
-    "versionName": "2.6.0 Primary",
-    "url": "https://github.com/irfanrohith8897/savemate-updates/releases/download/v2.6.0/SaveMate-2.6.0-Primary-universal.apk",
-    "notes": "Primary release. Faster repeat analysis, shorter network retries, and parallel downloads for segmented media."
+    "versionCode": 19,
+    "versionName": "2.7.0",
+    "url": "https://github.com/irfanrohith8897/savemate-updates/releases/download/v2.7.0/SaveMate-2.7.0-universal.apk",
+    "notes": "Download recovery and retries, scheduling, quality presets, previews, batch links, conversion, storage tools, subtitle languages and smoother controls."
   },
   "windows": {
-    "versionCode": 17,
-    "versionName": "2.6.0 Primary",
-    "url": "https://github.com/irfanrohith8897/savemate-updates/releases/download/v2.6.0/SaveMate-2.6.0-Primary-Windows-Setup.exe",
-    "notes": "Primary release. Faster repeat analysis, shorter network retries, and parallel downloads for segmented media."
+    "versionCode": 18,
+    "versionName": "2.7.0",
+    "url": "https://github.com/irfanrohith8897/savemate-updates/releases/download/v2.7.0/SaveMate-2.7.0-Windows-Setup.exe",
+    "notes": "Download recovery and retries, scheduling, quality presets, previews, batch links, conversion, storage tools, subtitle languages and smoother controls."
   }
 }
