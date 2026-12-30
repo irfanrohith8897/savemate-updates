@@ -1,14 +1,14 @@
 {
   "android": {
-    "versionCode": 23,
-    "versionName": "2.7.4",
-    "url": "https://github.com/irfanrohith8897/savemate-updates/releases/download/v2.7.4/SaveMate-2.7.4-universal.apk",
-    "notes": "Fixes missing download history entries and long press handling, updates the app icon with the accent color, and speeds up download startup."
+    "versionCode": 24,
+    "versionName": "2.7.5",
+    "url": "https://github.com/irfanrohith8897/savemate-updates/releases/download/v2.7.5/SaveMate-2.7.5-universal.apk",
+    "notes": "Convert videos to H.264 and AAC MP4 for CapCut."
   },
   "windows": {
-    "versionCode": 21,
-    "versionName": "2.7.3",
-    "url": "https://github.com/irfanrohith8897/savemate-updates/releases/download/v2.7.3/SaveMate-2.7.3-Windows-Setup.exe",
-    "notes": "Improved subtitle fetching and embedding, including in Incognito mode."
+    "versionCode": 23,
+    "versionName": "2.7.5",
+    "url": "https://github.com/irfanrohith8897/savemate-updates/releases/download/v2.7.5/SaveMate-2.7.5-Windows-Setup.exe",
+    "notes": "Convert videos to H.264 and AAC MP4 for CapCut."
   }
 }
